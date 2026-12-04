@@ -2,10 +2,21 @@
 
 A travel social app prototype that mixes Instagram-style trip sharing with TripAdvisor-style reviews. Travelers post where they went and rate it; tour operators, hotels and guides post what they offer and take bookings through direct messages.
 
-- **Try it:** https://www.wendelfreitas.com/wanderlust/app/
-- **Case study:** https://www.wendelfreitas.com/wanderlust/
+**[Open the live app](https://www.wendelfreitas.com/wanderlust/app/)** · **[Read the case study](https://www.wendelfreitas.com/wanderlust/)**
 
 ![Wanderlust screens](docs/cover.jpg)
+
+## My role
+
+I'm an e-commerce and growth marketer, not a developer. I own the idea, the flows and the look, and I direct Claude to write the code. That gets a concept from a brief to something people can tap on while it is still cheap to change.
+
+| | |
+|---|---|
+| **My role** | Product concept, UX flows, art direction and copy |
+| **How it was built** | I briefed, reviewed and directed. Claude wrote the code |
+| **Status** | Interactive prototype with sample data |
+
+**What this project shows:** A two-sided content model: travelers bring reviews and reach, providers bring inventory, and direct messages close the booking.
 
 ## Features
 
@@ -26,22 +37,16 @@ A travel social app prototype that mixes Instagram-style trip sharing with TripA
 | **Profile** | **New post** | **Messages** | **Reviews** |
 | ![](docs/thumbs/profile.jpg) | ![](docs/thumbs/create.jpg) | ![](docs/thumbs/chat.jpg) | ![](docs/thumbs/detail.jpg) |
 
-## What is in here
-
-| Path | Contents |
-|---|---|
-| `app/index.html` | The whole app: one HTML file, no framework, no build step. |
-| `docs/` | Screenshots, thumbnails and the cover image. |
-| `site/case-page.html` | The portfolio case study page. |
-| `scripts/shoot.py` | Playwright script that renders the screenshots. |
-
-## Running
-
-Open `app/index.html` in a browser. URL options:
-
-- `?screen=explore` (also `map`, `trips`, `profile`, `create`, `chat`, `detail`, `inbox`, `notif`) opens a given screen
-- `?embed` for use inside an iframe, `?bare` for a full-bleed phone view
+## Credits
 
 All content is sample data and nothing is saved. Photos are from [Unsplash](https://unsplash.com).
 
-Designed and directed by Wendel de Freitas; written with Claude.
+## For developers
+
+File map, URL options, build steps and deploy notes are in [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md).
+
+---
+
+**Wendel de Freitas** · E-commerce Director and growth marketer in Miami. 10+ years scaling DTC brands across the US, Europe, the Middle East and LATAM. I design and direct products like this one and build them with Claude.
+
+[Portfolio](https://www.wendelfreitas.com) · [All case studies](https://www.wendelfreitas.com/cases) · [LinkedIn](https://www.linkedin.com/in/wendel-de-freitas/)
